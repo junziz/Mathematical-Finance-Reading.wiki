@@ -9,3 +9,5 @@ Welcome to the Mathematical-Finance-Anran wiki!
 - Application to risk analysis: [Risk2016](http://www.mdpi.com/2227-9091/4/3/32/htm), [Comp2015](https://arxiv.org/pdf/1312.1645.pdf)
 - Other applications: [ShapeHyper2015](http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Shi_Shape_Analysis_With_CVPR_2016_paper.pdf), [LP2015](https://www-user.tu-chemnitz.de/~alopi/publications/ScenGenArticle2.pdf), [Stable2013](http://library.utia.cas.cz/separaty/2013/E/omelchenko-behavior%20and%20convergence%20of%20wasserstein%20metric%20in%20the%20framework%20of%20stable%20distributions.pdf), [Contract2014](https://arxiv.org/pdf/1310.4264v3.pdf), [Calculus](http://www.mis.mpg.de/fileadmin/otto/OttoWest.pdf), [ContractMC2015](http://im.ufrj.br/~manuel/pics/Contractions.pdf), [Evaluation2005]http://epubs.siam.org/doi/pdf/10.1137/110857088
 - Reading for fun: [ExpWasser2004](https://pandasthumb.org/archives/2004/08/a-quick-explana.html)
+
+##
