@@ -1,3 +1,8 @@
+library(devtools)
+install_github("muschellij2/latexreadme")
+library(latexreadme)
+args(parse_latex)
+
 Welcome to the Mathematical-Finance-Anran wiki!
 
 ## Wasserstein Distances/Metrics
