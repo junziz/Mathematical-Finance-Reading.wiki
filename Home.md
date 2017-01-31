@@ -25,6 +25,8 @@ Welcome to the Mathematical-Finance-Anran wiki!
 - Webpages: [Wiki](https://en.wikipedia.org/wiki/Robust_statistics), [Brief](https://egret.psychol.cam.ac.uk/statistics/local_copies_of_sources_Cardinal_and_Aitken_ANOVA/A_Brief_Overview_of_Robust_Statistics.htm)
 
 ### K-means convergence with Bregman Divergence
+- Do better with noise, and converge for almost every Bregman divergence: [Worst&Smoothed](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.175.860&rep=rep1&type=pdf)
+- Basic K-means review: [Review1](https://www.cs.utah.edu/~jeffp/teaching/cs5955/L10-kmeans.pdf), [Review2](https://pdfs.semanticscholar.org/0074/4cb7cc9ccbbcdadbd5ff2f2fee6358427271.pdf)
 
 
 
