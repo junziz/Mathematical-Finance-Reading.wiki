@@ -27,6 +27,7 @@ Welcome to the Mathematical-Finance-Anran wiki!
 ### K-means convergence with Bregman Divergence
 - Do better with noise, and converge for almost every Bregman divergence: [Worst&Smoothed](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.175.860&rep=rep1&type=pdf)
 - Basic K-means review: [Review1](https://www.cs.utah.edu/~jeffp/teaching/cs5955/L10-kmeans.pdf), [Review2](https://pdfs.semanticscholar.org/0074/4cb7cc9ccbbcdadbd5ff2f2fee6358427271.pdf)
+- Scaling issues: [Preprocessing](http://scikit-learn.org/stable/modules/preprocessing.html), [Disadvantage](http://stats.stackexchange.com/questions/133656/how-to-understand-the-drawbacks-of-k-means/133694#133694)
 
 
 
