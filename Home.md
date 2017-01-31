@@ -3,7 +3,7 @@ Welcome to the Mathematical-Finance-Anran wiki!
 ## Wasserstein Distances/Metrics
 
 ### Basic Definitions
-- p-th moment existence argument in the definition -- arbitrary x_0 or some x_0? Also consider inner relationship between other terminologies.
+- p-th moment existence argument in the definition -- arbitrary x_0 or some x_0? Also consider inner relationship between other terminologies.[Wiki](https://en.wikipedia.org/wiki/Wasserstein_metric)
 - Theoretical introduction: [WasserDist2015](http://n.ethz.ch/~gbasso/download/A%20Hitchhikers%20guide%20to%20Wasserstein/A%20Hitchhikers%20guide%20to%20Wasserstein.pdf), [Kuwada2011](http://www.math.tohoku.ac.jp/~aida/workshop/H23-Daisympo/kuwada.pdf), [WasserDist2009](http://download.springer.com/static/pdf/647/chp%253A10.1007%252F978-3-540-71050-9_6.pdf?originUrl=http%3A%2F%2Flink.springer.com%2Fchapter%2F10.1007%2F978-3-540-71050-9_6&token2=exp=1485857159~acl=%2Fstatic%2Fpdf%2F647%2Fchp%25253A10.1007%25252F978-3-540-71050-9_6.pdf%3ForiginUrl%3Dhttp%253A%252F%252Flink.springer.com%252Fchapter%252F10.1007%252F978-3-540-71050-9_6*~hmac=8e1fd1753bfaa497a5c5760ed03a8548b0b36e4f7b0fb886d2eec7c480ff00d9), [DiscreteWasser2011](https://pdfs.semanticscholar.org/cf7c/e11c67206268acdeef4d3c58d3e4586b291c.pdf), [GWasser2014](https://arxiv.org/pdf/1304.7014v3.pdf)
 
 ### Applications of Wasserstein Distances/Metrics
