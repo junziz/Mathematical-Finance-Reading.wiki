@@ -15,3 +15,12 @@ Welcome to the Mathematical-Finance-Anran wiki!
 - Repository of papers: [RepoSite](http://www.kellogg.northwestern.edu/faculty/alnajjar/htm/page2/styled-12/index.html)
 - Related papers: [InterBank2012](https://www.aeaweb.org/conference/2012/retrieve.php?pdfid=530), [R&D2015](http://iri.jrc.ec.europa.eu/documents/10180/424355/R%26D%20profitability.%20The%20role%20of%20risk%20and%20knightian%20uncertainty), [Irrev2006](http://ac.els-cdn.com/S0022053107000385/1-s2.0-S0022053107000385-main.pdf?_tid=7785fdc2-e79f-11e6-953f-00000aacb35e&acdnat=1485858457_f46e68cfbddb54c0f8b8c2acccf9495d), [DecMak2015](http://www.economics-ejournal.org/economics/discussionpapers/2015-42/file), [Observe2016](https://www.aei.org/wp-content/uploads/2016/12/Knightian-uncertainty-Hassett-Zhong-Jan-update.pdf)
 - For fun: [MITNews](http://news.mit.edu/2010/explained-knightian-0602), [FRB](https://www.federalreserve.gov/econresdata/notes/feds-notes/2014/some-implications-of-knightian-uncertainty-for-finance-and-regulation-20140410.html), [Bayes2014](http://lesswrong.com/lw/jlh/knightian_uncertainty_from_a_bayesian_perspective/), [Ambiguity2014](http://lesswrong.com/lw/kcl/knightian_uncertainty_and_ambiguity_aversion/)
+
+## Robust Statistics
+- Examples: [ShortCourse](http://www.rci.rutgers.edu/~dtyler/ShortCourse.pdf), [Book1](http://www.wiley.com/WileyCDA/WileyTitle/productCd-0470010924.html), [Book2](http://www.wiley.com/WileyCDA/WileyTitle/productCd-0470129905.html)
+- Webpages: [Wiki](https://en.wikipedia.org/wiki/Robust_statistics), [Brief](https://egret.psychol.cam.ac.uk/statistics/local_copies_of_sources_Cardinal_and_Aitken_ANOVA/A_Brief_Overview_of_Robust_Statistics.htm)
+
+### K-means convergence with Bregman Divergence
+
+
+
