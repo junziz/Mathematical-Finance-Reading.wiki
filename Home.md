@@ -1,4 +1,4 @@
-Welcome to the Mathematical-Finance-Anran wiki!
+Welcome to the Mathematical-Finance-Reading wiki!
 
 ## Wasserstein Distances/Metrics
 
